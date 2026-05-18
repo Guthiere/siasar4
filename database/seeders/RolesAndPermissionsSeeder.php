@@ -15,22 +15,23 @@ class RolesAndPermissionsSeeder extends Seeder
 
         // Create permissions
         $permissions = [
-            'view users',
-            'create users',
-            'edit users',
-            'delete users',
-            'assign roles',
-            'assign permissions',
-            'view roles',
-            'create roles',
-            'edit roles',
-            'delete roles',
-            'view permissions',
-            'manage surveys',
-            'validate surveys',
-            'approve surveys',
-            'view reports',
-            'export data',
+            'manage-users',
+            'view-users',
+            'create-users',
+            'edit-users',
+            'delete-users',
+            'assign-roles',
+            'assign-permissions',
+            'view-roles',
+            'create-roles',
+            'edit-roles',
+            'delete-roles',
+            'view-permissions',
+            'manage-surveys',
+            'validate-surveys',
+            'approve-surveys',
+            'view-reports',
+            'export-data',
         ];
 
         foreach ($permissions as $permission) {
@@ -43,40 +44,41 @@ class RolesAndPermissionsSeeder extends Seeder
 
         $adminRole = Role::findOrCreate('Admin', 'web');
         $adminRole->givePermissionTo([
-            'view users',
-            'create users',
-            'edit users',
-            'delete users',
-            'assign roles',
-            'assign permissions',
-            'view roles',
-            'edit roles',
-            'view permissions',
-            'manage surveys',
-            'validate surveys',
-            'view reports',
-            'export data',
+            'manage-users',
+            'view-users',
+            'create-users',
+            'edit-users',
+            'delete-users',
+            'assign-roles',
+            'assign-permissions',
+            'view-roles',
+            'edit-roles',
+            'view-permissions',
+            'manage-surveys',
+            'validate-surveys',
+            'view-reports',
+            'export-data',
         ]);
 
         $encuestadorRole = Role::findOrCreate('encuestador', 'web');
         $encuestadorRole->givePermissionTo([
-            'manage surveys',
-            'view reports',
+            'manage-surveys',
+            'view-reports',
         ]);
 
         $validadorRole = Role::findOrCreate('validador', 'web');
         $validadorRole->givePermissionTo([
-            'validate surveys',
-            'view reports',
+            'validate-surveys',
+            'view-reports',
         ]);
 
         $supervisorRole = Role::findOrCreate('supervisor', 'web');
         $supervisorRole->givePermissionTo([
-            'manage surveys',
-            'validate surveys',
-            'approve surveys',
-            'view reports',
-            'export data',
+            'manage-surveys',
+            'validate-surveys',
+            'approve-surveys',
+            'view-reports',
+            'export-data',
         ]);
     }
 }

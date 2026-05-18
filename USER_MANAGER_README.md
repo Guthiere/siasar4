@@ -28,21 +28,22 @@ The `UserManager` component is a comprehensive Livewire single-file component th
 
 ### Display the Component
 
-In any Blade template, include the component:
+En cualquier template Blade, incluye el componente usando una de estas opciones:
 
+**Opción 1: Tag Livewire (Recomendado)**
 ```blade
 <livewire:user-manager />
 ```
 
-Or use the component tag:
-
+**Opción 2: Tag Blade Component**
 ```blade
 <x-user-manager />
 ```
 
 ### Component Location
 
-- **File**: `resources/views/components/⚡user-manager.blade.php`
+- **File (Livewire tag)**: `resources/views/components/user-manager.blade.php`
+- **File (Blade tag)**: `resources/views/components/user-manager.blade.php`
 - **Type**: Single-file Livewire component (SFC)
 
 ## Roles
